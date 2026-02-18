@@ -1,0 +1,12 @@
+{"level":"info","message":"Database connected successfully","service":"craftculture-backend","timestamp":"2026-02-16 11:15:09"}
+{"level":"info","message":"Server running on port 5000","service":"craftculture-backend","timestamp":"2026-02-16 11:15:09"}
+{"level":"info","message":"Database connected successfully","service":"craftculture-backend","timestamp":"2026-02-16 15:09:52"}
+{"level":"info","message":"Server running on port 5000","service":"craftculture-backend","timestamp":"2026-02-16 15:09:52"}
+{"level":"info","message":"Database connected successfully","service":"craftculture-backend","timestamp":"2026-02-18 09:49:04"}
+{"level":"info","message":"Server running on port 5000","service":"craftculture-backend","timestamp":"2026-02-18 09:49:05"}
+{"level":"info","message":"Database connected successfully","service":"craftculture-backend","timestamp":"2026-02-18 10:04:42"}
+{"level":"info","message":"Server running on port 5000","service":"craftculture-backend","timestamp":"2026-02-18 10:04:43"}
+{"level":"warn","message":"404 - GET /admin/Bag/bag1.jpeg","service":"craftculture-backend","timestamp":"2026-02-18 10:22:11"}
+{"level":"warn","message":"404 - GET /admin/Bag/bag3.jpeg","service":"craftculture-backend","timestamp":"2026-02-18 10:23:27"}
+{"level":"warn","message":"404 - GET /admin/Bag/bag2.jpeg","service":"craftculture-backend","timestamp":"2026-02-18 10:23:45"}
+{"level":"warn","message":"404 - GET /admin/Bag/bag3.jpeg","service":"craftculture-backend","timestamp":"2026-02-18 10:25:19"}
